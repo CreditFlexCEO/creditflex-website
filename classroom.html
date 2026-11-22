@@ -1,28 +1,472 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="CreditFlex Academy FIN 101: understandable adult financial education, with practical reading and free introductory lessons."><title>FIN 101 | CreditFlex Academy</title>
-<style>
-:root{--navy:#0b1d32;--navy2:#16334e;--gold:#c59c58;--cream:#f7f5f0;--white:#fff;--text:#22354a;--muted:#56687a;--border:#dfe4e8;--sky:#eef3f5;color:var(--text);font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--cream)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}a{color:inherit}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.025em;line-height:1.2}h1,h2,h3,p{margin-top:0}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.top{background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}.top-inner{max-width:1220px;margin:auto;padding:17px 24px;display:flex;justify-content:space-between;align-items:center;gap:14px}.brand{font:700 1.35rem Georgia,serif;text-decoration:none}.brand em{font-style:normal;color:#e5c086}.return{font-size:.85rem;color:#e3d5c2;text-decoration:none}.return:hover{text-decoration:underline}.hero{background:linear-gradient(110deg,#0c2138,#1d405a);color:#fff}.hero-inner{max-width:1220px;margin:auto;padding:43px 24px 48px;display:flex;justify-content:space-between;gap:42px;align-items:center}.eyebrow,.smallcaps{font:800 .72rem/1.4 system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#a97d41}.hero .eyebrow{color:#e4c087}.hero h1{font-size:clamp(2.6rem,5vw,4.5rem);margin:14px 0 13px}.hero p{max-width:680px;color:#dbe5ee;font-size:1.03rem}.course-card{min-width:210px;padding:21px;border:1px solid #8c9b9c55;background:#ffffff0a;border-radius:12px}.course-card strong{font-family:Georgia,serif;font-size:2rem;font-weight:400;color:#e8c38c}.course-card span{display:block;font-size:.8rem;color:#e8e5de}.notice{max-width:1220px;margin:19px auto 0;padding:14px 19px;border-radius:7px;border-left:4px solid var(--gold);background:#fff4db;font-size:.85rem}.layout{max-width:1220px;margin:auto;display:grid;grid-template-columns:300px minmax(0,1fr);gap:24px;padding:23px 24px 65px}.side,.main{background:white;border:1px solid var(--border);border-radius:12px;box-shadow:0 8px 32px #12304709}.side{align-self:start;position:sticky;top:18px;overflow:hidden}.sideheader{padding:22px;border-bottom:1px solid var(--border)}.sideheader h2{font-size:1.3rem;margin:7px 0}.sideheader p{font-size:.85rem;color:var(--muted);margin:0}.syllabus{list-style:none;margin:0;padding:9px}.syllabus-item{display:flex;gap:10px;align-items:flex-start;padding:13px 11px;border-radius:8px;text-decoration:none}.syllabus-item.current{background:var(--navy);color:#fff}.syllabus-item.pending{color:#677687}.syllabus-item strong,.syllabus-item small{display:block;line-height:1.4}.syllabus-item strong{font-size:.85rem}.syllabus-item small{font-size:.73rem;margin-top:4px}.syllabus-number{font-weight:800;color:var(--gold);font-size:.8rem}.sidebottom{border-top:1px solid var(--border);padding:18px 22px;color:var(--muted);font-size:.82rem}.main{overflow:hidden}.innerhead{padding:29px 35px 23px;border-bottom:1px solid var(--border)}.innerhead h2{font-size:2rem;margin:9px 0}.innerhead p{color:var(--muted);margin:0}.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}.pill{font-size:.72rem;font-weight:750;background:var(--sky);padding:6px 11px;border-radius:20px}.lessonnav{display:flex;flex-wrap:wrap;gap:8px;padding:16px 35px;background:#fafaf9;border-bottom:1px solid var(--border)}.tab{padding:10px 16px;border:0;border-radius:7px;font-weight:750;color:#344e66;background:#e8edf0}.tab.active{background:var(--navy);color:#f2d29c}.panel{max-width:850px;padding:31px 35px 43px}.panel[hidden]{display:none}.panel h2{font-size:1.9rem;margin-bottom:15px}.panel h3{font-size:1.45rem;margin-bottom:13px}.panel p{line-height:1.8}.panel li{margin:9px 0}.lead{font-size:1.1rem;color:#344b60}.soft{padding:23px 25px;background:var(--sky);border-radius:9px;margin:22px 0;border-left:4px solid var(--navy)}.soft h3{font-size:1.23rem;margin-top:0}.gold{padding:23px;background:#fbf4e4;border:1px solid #e0c99a;border-radius:9px;margin:22px 0}.reading-section{padding:22px 0 20px;border-bottom:1px solid var(--border)}.section-count{font-size:.72rem!important;color:#9c7139;font-weight:800;letter-spacing:.12em}.reading-section h3{margin-top:8px}.actionbar{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;margin-top:29px}.btn{border:0;background:var(--navy);color:#f1d09c;border-radius:7px;font-size:.89rem;font-weight:800;padding:13px 18px;min-height:48px}.btn:hover{background:#24455f}.btn.ghost{background:#edf1f3;color:var(--navy)}.question{padding:22px;border:1px solid var(--border);margin:17px 0;border-radius:9px}.question legend{font-weight:750;padding:0 4px}.q-no{color:#9c7139}.option{display:flex;gap:10px;align-items:flex-start;padding:9px 8px;border-radius:7px;font-size:.95rem;cursor:pointer}.option:hover{background:var(--sky)}.option input{margin-top:7px;accent-color:#9c7139}.feedback{padding:12px 14px;margin-top:13px;background:#eef3f2;border-radius:7px;font-size:.88rem}.feedback.fail{background:#fff2e3}.grade{padding:17px 21px;background:#fbf1d9;border-radius:8px;margin:19px 0}.foot{background:var(--navy);color:#dce2e9;font-size:.8rem;padding:24px;text-align:center}.note{font-size:.84rem;color:var(--muted)}.reflect{display:block;width:100%;min-height:130px;border:1px solid #abb8c2;padding:13px;border-radius:7px;font:inherit}.tagline{font-family:Georgia,serif;font-size:1.2rem;line-height:1.6;color:#384d62}.completion{padding:18px 21px;border-radius:8px;background:#e8f1eb;margin-top:22px}.divider{height:1px;background:var(--border);margin:23px 0}
-@media(max-width:900px){.layout{grid-template-columns:1fr}.side{position:static}.hero-inner{align-items:flex-start}.course-card{display:none}}@media(max-width:600px){.hero-inner{padding:34px 18px}.layout{padding:14px 12px 50px}.top-inner{padding:16px}.panel{padding:24px 20px 34px}.lessonnav{padding:14px}.innerhead{padding:24px 20px}.hero h1{font-size:2.55rem}.syllabus-item{padding:10px}.sideheader{padding:17px}}
-</style></head><body>
-<header class="top"><div class="top-inner"><a class="brand" href="index.html">Credit<em>Flex</em> Academy</a><a class="return" href="index.html">← Back to CreditFlex</a></div></header>
-<section class="hero"><div class="hero-inner"><div><div class="eyebrow">FIN 101 · Personal Finance Fundamentals</div><h1>Money makes more sense<br>when someone explains it well.</h1><p>A mature, approachable financial education course. Clear teaching, relatable examples, and questions that help you understand—not pages of calculations.</p></div><div class="course-card"><span>COMPLETE COURSE PLAN</span><strong>6 classes</strong><span>Free introduction + full course in development</span></div></div></section>
-<div class="notice" role="note"><strong>Free Class 1 preview:</strong> The complete paid course, student accounts, and saved grades are not open yet. This preview never asks for financial details or payment. Your practice answers are not saved.</div>
-<div class="layout"><aside class="side" aria-label="FIN 101 syllabus"><div class="sideheader"><div class="smallcaps">YOUR LEARNING PATH</div><h2>FIN 101 · Six classes</h2><p>Begin with an introduction. The full course offers deeper lessons, workbooks, assessments, and progress tracking when launched.</p></div><ol class="syllabus"><li><a href='#lesson' class="syllabus-item current"><span class="syllabus-number">01</span><span><strong>Your Money, Without the Confusion</strong><small>Free introduction · explore now</small></span><span aria-hidden="true">✓</span></a></li><li><div class="syllabus-item pending"><span class="syllabus-number">02</span><span><strong>Making Your Money Last</strong><small>Paid course · enrollment not open</small></span><span aria-hidden="true">🔒</span></div></li><li><div class="syllabus-item pending"><span class="syllabus-number">03</span><span><strong>Spending Choices That Fit Your Life</strong><small>Paid course · enrollment not open</small></span><span aria-hidden="true">🔒</span></div></li><li><div class="syllabus-item pending"><span class="syllabus-number">04</span><span><strong>Knowing Where You Stand Financially</strong><small>Paid course · enrollment not open</small></span><span aria-hidden="true">🔒</span></div></li><li><div class="syllabus-item pending"><span class="syllabus-number">05</span><span><strong>Goals You Can Actually Reach</strong><small>Paid course · enrollment not open</small></span><span aria-hidden="true">🔒</span></div></li><li><div class="syllabus-item pending"><span class="syllabus-number">06</span><span><strong>Protecting Yourself From Expensive Money Traps</strong><small>Paid course · enrollment not open</small></span><span aria-hidden="true">🔒</span></div></li></ol><div class="sidebottom"><b>Instructor: Sunny</b><p>Sunny introduces the paid courses in short videos. Free lessons are reading-only.</p></div></aside>
-<main class="main" id="lesson"><div class="innerhead"><div class="smallcaps">FREE INTRODUCTORY CLASS · 01 / 06</div><h2>Your Money, Without the Confusion</h2><p>You can work hard and still wonder why money feels tight. The first lesson is learning what you actually have available, without judging yourself or doing pages of arithmetic.</p><p><a class="btn" href="class-1-experience.html">Start Interactive Class 1 →</a></p><div class="pills"><span class="pill">No math drills</span><span class="pill">Everyday language</span><span class="pill">Reading + knowledge check</span></div></div>
-<nav class="lessonnav" aria-label="Class navigation"><button class="tab active" type="button" data-tab="welcome">Welcome</button><button class="tab" type="button" data-tab="reading">Today's Lesson</button><button class="tab" type="button" data-tab="reflect">Takeaway</button><button class="tab" type="button" data-tab="review">Check Your Understanding</button></nav>
-<section class="panel" id="welcome"><div class="smallcaps">WELCOME TO CLASS</div><h2>A better way to learn about money.</h2><p class="lead">This isn't a math test and you don't need to share personal financial information. We're going to make sense of a situation almost everyone recognizes: getting paid, paying bills, and trying to make the money last.</p><div class="soft"><h3>What you will learn today</h3><ul><li>Recognize the difference between income you are promised and money you actually receive</li><li>Explain why deductions and changing income affect household decisions</li><li>Identify dependable money for regular bills</li></ul></div><p class="tagline">“The point is not to know every financial term. The point is to understand enough to make a better decision the next time money comes in.”</p><div class="actionbar"><a href="index.html" class="btn ghost">← Homepage</a><button class="btn" data-next="reading">Begin the Lesson →</button></div></section>
-<section class="panel" id="reading" hidden><div class="smallcaps">TODAY'S COMPLETE INTRODUCTORY LESSON</div><h2>Let's make sense of your money.</h2><p class="lead">Follow along at your own pace. Each short section teaches one idea before moving on.</p><section class="reading-section" id="part-1"><p class="section-count">PART 1 OF 4</p><h3>The paycheck is not the whole story</h3><p>A job offer might say $20 an hour, but your bank deposit is usually smaller. Gross pay is the amount you earn before deductions. Net pay is the money remaining after taxes and other deductions. It is the net amount that is available for groceries, rent, transport, and other bills.</p><p>This is why some adults feel caught off guard by their first check at a new job. They made commitments based on the larger number. A sound starting point is not to memorize formulas, but to look at what reliably reaches the household.</p></section><section class="reading-section" id="part-2"><p class="section-count">PART 2 OF 4</p><h3>Read the story your pay stub tells</h3><p>A pay stub often contains earnings, hours, federal and state income tax withholding, Social Security and Medicare withholding, and benefits such as insurance. Some people also have retirement contributions. These entries answer two questions: What did I earn? What was taken out?</p><p>You do not need to be an accountant. Check that the hours and pay rate look right, that deductions are understandable, and that the final take-home amount matches the deposit. When something seems wrong, ask payroll to explain it.</p></section><section class="reading-section" id="part-3"><p class="section-count">PART 3 OF 4</p><h3>When income arrives matters</h3><p>A person paid every two weeks usually receives 26 paychecks over a year. A person paid twice each month normally receives 24. That difference matters when deciding which bills are due before the next deposit.</p><p>A practical way to organize regular bills is to plan around two biweekly paychecks in a normal month. Some months include a third check. That extra payday is not free money: it can help cover an upcoming expense, savings, or a bill that has been difficult to catch up on.</p></section><section class="reading-section" id="part-4"><p class="section-count">PART 4 OF 4</p><h3>What to do if your hours change</h3><p>Workers with changing shifts, tips, or overtime may have very different deposits from month to month. If you promise all of your largest paycheck to fixed bills, a slow month can become stressful.</p><p>Review several recent deposits, identify a conservative amount you can usually count on, and build basic obligations around that number where possible. Extra earnings can be assigned a purpose after they arrive. If the dependable amount does not cover essentials, the lesson is not that you failed; it tells you which gap needs a practical solution.</p></section><div class="gold"><div class="smallcaps">REAL-LIFE EXAMPLE</div><h3>Keisha&#39;s Friday paycheck</h3><p>Keisha sees $1,520 in gross earnings on her two-week pay stub. Her deductions total $423.28, leaving $1,096.72 deposited. She does not need to calculate a complicated tax formula to understand the lesson: the smaller number, not the gross amount, is what she can assign to bills. She also learns to check the dates on her bills against her actual paydays.</p><p><strong>Remember:</strong> Find the take-home amount on a real or sample pay stub, and look at when it arrives.</p></div><div class="actionbar"><button class="btn ghost" data-next="welcome">← Welcome</button><button class="btn" data-next="reflect">What Did I Learn? →</button></div></section>
-<section class="panel" id="reflect" hidden><div class="smallcaps">LET'S MAKE IT PRACTICAL</div><h2>What will you remember?</h2><p>You don't need a worksheet full of calculations. This one reflection is about understanding, not getting a perfect number.</p><div class="soft"><h3>Think about this</h3><p>Without entering any private account information, name one thing you would check first on a paycheck or benefits statement. Why?</p></div><label for="reflection"><strong>Your reflection (optional)</strong></label><textarea class="reflect" id="reflection" placeholder="Write your thoughts here. This preview does not save or submit them."></textarea><p class="note">No personal financial information, account numbers, or passwords, please.</p><div class="actionbar"><button class="btn ghost" data-next="reading">← Review Lesson</button><button class="btn" data-next="review">Take the Knowledge Check →</button></div></section>
-<section class="panel" id="review" hidden><div class="smallcaps">LESSON KNOWLEDGE CHECK</div><h2>Five questions. No calculator needed.</h2><p>Choose the answer that makes the most sense based on what we taught. You'll receive explanations, and you can try again. This is a free practice check, not a saved student grade.</p><form id="quiz"><fieldset class="question" data-question="0"><legend><span class="q-no">1.</span> Which number is most useful when planning what you can spend on routine bills?</legend><label class="option"><input type="radio" name="q0" value="0"><span>The job-advertised salary</span></label><label class="option"><input type="radio" name="q0" value="1"><span>Reliable take-home income</span></label><label class="option"><input type="radio" name="q0" value="2"><span>The amount before taxes</span></label><div class="feedback" hidden></div></fieldset><fieldset class="question" data-question="1"><legend><span class="q-no">2.</span> What is a practical reason to look at a pay stub?</legend><label class="option"><input type="radio" name="q1" value="0"><span>To check hours and deductions</span></label><label class="option"><input type="radio" name="q1" value="1"><span>To guess next year&#39;s tax refund</span></label><label class="option"><input type="radio" name="q1" value="2"><span>To determine your credit score</span></label><div class="feedback" hidden></div></fieldset><fieldset class="question" data-question="2"><legend><span class="q-no">3.</span> What does being paid biweekly normally mean?</legend><label class="option"><input type="radio" name="q2" value="0"><span>Twice each month on fixed dates</span></label><label class="option"><input type="radio" name="q2" value="1"><span>Every two weeks</span></label><label class="option"><input type="radio" name="q2" value="2"><span>Every week</span></label><div class="feedback" hidden></div></fieldset><fieldset class="question" data-question="3"><legend><span class="q-no">4.</span> Why can overtime be risky to rely on for every fixed bill?</legend><label class="option"><input type="radio" name="q3" value="0"><span>It always raises taxes to 50%</span></label><label class="option"><input type="radio" name="q3" value="1"><span>It may not be available consistently</span></label><label class="option"><input type="radio" name="q3" value="2"><span>It never appears on pay stubs</span></label><div class="feedback" hidden></div></fieldset><fieldset class="question" data-question="4"><legend><span class="q-no">5.</span> A third paycheck arrives in one month. What is a thoughtful first step?</legend><label class="option"><input type="radio" name="q4" value="0"><span>Spend it immediately</span></label><label class="option"><input type="radio" name="q4" value="1"><span>Consider upcoming bills and savings goals</span></label><label class="option"><input type="radio" name="q4" value="2"><span>Assume next month has three checks too</span></label><div class="feedback" hidden></div></fieldset><div class="grade" id="result" hidden role="status"></div><div class="actionbar"><button class="btn ghost" type="button" data-next="reading">← Review Lesson</button><button class="btn" type="submit" id="check">Check My Answers</button><button class="btn ghost" type="button" id="retake" hidden>Try Again</button></div></form><div id="end" class="completion" hidden><strong>You've completed the introductory class.</strong><p>The full FIN 101 course will expand these ideas through five additional classes, guided tools, and graded assignments once enrollment opens.</p></div></section></main></div>
-<footer class="foot">CreditFlex LLC · General, non-credit financial education · No accredited college credit or regulated credit-repair services offered</footer>
-<script>
-(()=>{"use strict";
-const tabs=["welcome","reading","reflect","review"];
-function show(tab){if(!tabs.includes(tab))return;for(const t of tabs){document.getElementById(t).hidden=t!==tab;const btn=document.querySelector('[data-tab="'+t+'"]');btn.classList.toggle("active",t===tab);btn.setAttribute("aria-current",t===tab?"step":"false");}document.querySelector(".main").scrollIntoView({block:"start",behavior:"smooth"});}
-document.querySelectorAll("[data-tab],[data-next]").forEach(b=>b.addEventListener("click",()=>show(b.dataset.tab||b.dataset.next)));
-const keys={"q1":{"explanation":"The money that actually reaches you is the safer starting point.","correctIndex":1},"q2":{"explanation":"A pay stub helps verify earnings and understand money withheld.","correctIndex":0},"q3":{"explanation":"Every two weeks normally means 26 paydays per year.","correctIndex":1},"q4":{"explanation":"Hours and overtime opportunities can change.","correctIndex":1},"q5":{"explanation":"Extra deposits can support planned needs, rather than impulse spending.","correctIndex":1}};
-const quiz=document.getElementById("quiz"),result=document.getElementById("result"),check=document.getElementById("check"),retake=document.getElementById("retake");
-quiz.addEventListener("submit",e=>{e.preventDefault();const fields=[...quiz.querySelectorAll("fieldset")];const answers=fields.map((f,i)=>f.querySelector('input[name="q'+i+'"]:checked'));if(answers.some(x=>!x)){result.hidden=false;result.textContent="Please answer all five questions before checking your answers.";return;}let score=0;fields.forEach((f,i)=>{const key=keys["q"+(i+1)],picked=Number(answers[i].value),ok=picked===key.correctIndex;if(ok)score++;const fb=f.querySelector(".feedback");fb.hidden=false;fb.classList.toggle("fail",!ok);fb.textContent=(ok?"Correct. ":"Let's review. ")+key.explanation;f.querySelectorAll("input").forEach(x=>x.disabled=true);});result.hidden=false;result.innerHTML="<strong>You understood "+score+" of 5 questions.</strong> "+(score>=4?"Well done. You have a solid grasp of the main ideas.":"Review the explanations, then give it another try.");check.hidden=true;retake.hidden=false;document.getElementById("end").hidden=false;result.scrollIntoView({block:"nearest",behavior:"smooth"});});
-retake.addEventListener("click",()=>{quiz.reset();quiz.querySelectorAll("input").forEach(x=>x.disabled=false);quiz.querySelectorAll(".feedback").forEach(x=>x.hidden=true);result.hidden=true;check.hidden=false;retake.hidden=true;document.getElementById("end").hidden=true;});
-})();
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>CreditFlex Academy | Private Class 1 Preview</title><style>
+:root{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:#14243a;background:#f2f5f9}*{box-sizing:border-box}body{margin:0;line-height:1.6}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.46}.top{background:linear-gradient(180deg,#101e36 0%,#132446 100%);color:white;padding:26px max(18px,calc((100vw - 1100px)/2));display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap;box-shadow:0 6px 22px rgba(15,28,53,.18)}.brand{display:flex;gap:14px;align-items:center}.brand>div:last-child{display:flex;flex-direction:column;gap:8px}.logo{background:#dfbb72;color:#111d33;font-weight:950;border-radius:14px;padding:12px 13px;font-size:18px;box-shadow:0 4px 14px rgba(0,0,0,.18)}.tiny{font-size:12px;color:#77859a}.top .tiny{color:#c9d2df}.top strong{font-size:22px;line-height:1.15;letter-spacing:.01em}.badge{font-size:11px;border:1px solid #c8a564;color:#e5c683;border-radius:30px;padding:7px 12px;letter-spacing:.07em;background:rgba(255,255,255,.04)}.layout{max-width:1100px;margin:26px auto;display:grid;grid-template-columns:250px 1fr;gap:21px;padding:0 18px}.sidebar,.panel{background:white;border:1px solid #e0e6ed;border-radius:18px;box-shadow:0 3px 16px #17263a0a}.sidebar{padding:16px;height:max-content;position:sticky;top:18px}.nav{width:100%;text-align:left;border:0;background:transparent;padding:13px 12px;border-radius:10px;font-weight:650;color:#465773;margin-bottom:4px}.nav.active{background:#152743;color:white}.nav small{font-size:11px;display:block;font-weight:400;opacity:.73}.main{min-width:0}.panel{padding:27px;margin-bottom:18px}.eyebrow{font-weight:800;font-size:12px;letter-spacing:.11em;color:#b1863e;text-transform:uppercase}.h1{font-size:28px;line-height:1.25;margin:8px 0 10px}.muted{color:#617187}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.stat{padding:16px;background:#f4f6f9;border:1px solid #e4eaf0;border-radius:12px}.stat b{font-size:24px;display:block;color:#172a45}.btn{border:0;background:#142540;color:#fff;border-radius:10px;padding:11px 16px;font-weight:750}.btn.secondary{background:#fff;color:#253957;border:1px solid #cdd6e0}.btn.gold{background:#c79c50;color:#14233b}.btn:hover:not(:disabled){filter:brightness(1.08)}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.block{border:1px solid #e1e6ed;padding:18px;border-radius:12px;margin:15px 0}.block h3{margin:0 0 7px;font-size:17px}.block p{margin:5px 0 9px}.practice{background:#f8f9fb;border-left:4px solid #c69b50}.option{display:block;text-align:left;width:100%;padding:12px 14px;border:1px solid #cfd8e3;border-radius:9px;background:#fff;color:#20334c;margin:8px 0}.option.selected{border-color:#b98e44;background:#fff9ea;box-shadow:inset 0 0 0 1px #b98e44}.result{background:#eef7f1;border:1px solid #a8d7b9;padding:12px 14px;border-radius:10px;margin-top:12px}.result.wrong{background:#fff5e8;border-color:#eccb97}.progress{height:9px;background:#e4eaf0;border-radius:10px;overflow:hidden}.progress div{height:100%;background:#ad8848;transition:width .2s}.video{background:linear-gradient(140deg,#1a2e4b,#101e33);color:white;border-radius:16px;padding:24px;text-align:center;min-height:140px;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:14px 0}.video .play{font-size:38px;color:#dfbd79}.video p{font-size:13px;color:#c8d2df;max-width:500px}.note{font-size:12px;color:#62738b}.caseitem{border-left:3px solid #d0a85e;padding:7px 0 9px 16px;margin:16px 0}.caseitem h3{margin:0}.caseitem p{margin:4px 0}.table{width:100%;border-collapse:collapse;font-size:14px}.table td,.table th{border-bottom:1px solid #e4e9ef;text-align:left;padding:9px}.table th{background:#f3f6fa}.num{width:180px;max-width:100%;padding:11px;border:1px solid #bfcada;border-radius:9px}.pill{display:inline-block;padding:4px 9px;border-radius:40px;background:#eef1f6;font-size:12px;font-weight:700}.callout{padding:13px 16px;border-radius:10px;background:#fff7e8;color:#62502f;font-size:14px}footer{padding:20px;text-align:center;color:#6c7787;font-size:12px}@media(max-width:770px){.layout{display:block;margin:14px auto}.sidebar{position:static;margin-bottom:15px}.sidebar .nav{width:auto;display:inline-block;margin:2px;font-size:13px}.sidebar .nav small{display:none}.panel{padding:18px}.grid{grid-template-columns:1fr}.top{padding:12px 18px}.h1{font-size:23px}}
+
+.locked-course-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.locked-course{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid #e1e6ed;border-radius:10px;background:#f9fafc;color:#45556d}.locked-course strong,.locked-course small{display:block}.locked-course small{font-size:12px;color:#697990;margin-top:2px}@media(max-width:620px){.locked-course-grid{grid-template-columns:1fr}}
+.dashboard-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,34%);align-items:center;gap:20px;margin-bottom:20px}.dashboard-hero-copy{min-width:0}.dashboard-photo-slot{aspect-ratio:4/3;min-height:175px;border:2px dashed #c3ac80;border-radius:14px;background:#f8f5ef;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;color:#6e5c42;padding:15px}.dashboard-photo-slot strong{font-size:15px}.dashboard-photo-slot small{font-size:12px}.dashboard-photo-icon{font-size:32px;line-height:1;color:#b3945b}.course-tag{display:inline-flex;align-items:center;gap:8px;width:max-content;background:rgba(223,187,114,.16);border:1px solid rgba(223,187,114,.45);color:#f4ddb0;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04)}.dashboard-course-tag{display:inline-flex;align-items:center;background:#e9d7b1;color:#6f5428;border:1px solid #d8bc86;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}.dashboard-hero-copy .h1{font-size:34px;margin-top:4px}.dashboard-hero-copy p{font-size:17px;max-width:60ch}@media(max-width:620px){.dashboard-hero{grid-template-columns:1fr;padding:20px}.dashboard-photo-slot{max-height:230px}.top{padding:22px 16px}.top strong{font-size:20px}.course-tag{font-size:12px}}
+.pathway-heading{display:inline-block;background:#142540;color:#dfbb72;border:1px solid #c8a564;border-radius:12px;padding:10px 16px;letter-spacing:.03em;box-shadow:0 4px 14px rgba(20,37,64,.12)}
+
+/* Professional FIN 101 classroom-only redesign — dashboard styles remain unchanged. */
+body.classroom-mode{background:#edf1f5;color:#15243a}
+body.classroom-mode .layout{max-width:1320px;grid-template-columns:268px minmax(0,1fr);gap:28px;align-items:start;margin:28px auto;padding:0 28px}
+body.classroom-mode .sidebar{padding:0;overflow:hidden;border:1px solid #d8e0e9;border-radius:13px;box-shadow:0 10px 30px rgba(20,35,55,.07);top:20px}
+body.classroom-mode .sidebar::before{content:'COURSE NAVIGATION';display:block;background:#14243e;color:#e1be79;letter-spacing:.18em;font-size:11px;font-weight:800;padding:20px 20px 16px}
+body.classroom-mode .sidebar>.eyebrow{display:none}
+body.classroom-mode .nav{display:flex;align-items:center;position:relative;margin:0;border-radius:0;border-bottom:1px solid #e9edf2;background:white;padding:18px 18px 18px 23px;font-size:13px;line-height:1.35;letter-spacing:.005em;min-height:62px}
+body.classroom-mode .nav.active{color:#152944;background:#f8f6f0;box-shadow:inset 4px 0 0 #bc914b}
+body.classroom-mode .nav:hover:not(.active){background:#f5f7fa}
+body.classroom-mode .nav small{font-size:10px;margin-left:5px;color:#798698}
+body.classroom-mode .sidebar hr{margin:0!important}
+body.classroom-mode .sidebar .note{margin:15px 12px 18px;padding:10px!important;font-size:11px;color:#718095;line-height:1.55}
+body.classroom-mode .main{min-width:0}
+body.classroom-mode .panel{border-radius:12px;padding:38px 44px;margin-bottom:22px;border:1px solid #dce3ed;box-shadow:0 10px 30px rgba(15,30,50,.045)}
+body.classroom-mode .main>.panel:first-of-type{border-top:5px solid #b99150}
+body.classroom-mode .eyebrow{font-size:11px;letter-spacing:.17em;color:#9b7130}
+body.classroom-mode .h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(30px,3.5vw,44px);line-height:1.14;letter-spacing:-.025em;font-weight:700;margin:12px 0 20px;color:#14243e}
+body.classroom-mode .main h2{font-family:Georgia,'Times New Roman',serif;font-size:26px;letter-spacing:-.015em;color:#14243e;margin:25px 0 14px}
+body.classroom-mode .main p{line-height:1.85;font-size:15px;color:#42516a}
+body.classroom-mode .main .muted{font-size:15px;border-left:3px solid #c5a166;padding-left:16px;margin:12px 0 25px;line-height:1.75}
+body.classroom-mode .block{background:#fff;border:0;border-top:1px solid #e1e6eb;border-radius:0;padding:27px 0 24px;margin:0}
+body.classroom-mode .block h3{font-family:Georgia,'Times New Roman',serif;font-size:22px;color:#172843;line-height:1.3;margin:8px 0 12px}
+body.classroom-mode .block p{font-size:15px;margin:8px 0;max-width:90ch}
+body.classroom-mode .block .eyebrow{display:inline-block;color:#977238;border:1px solid #e3d8c4;background:#faf8f3;border-radius:5px;padding:5px 9px;letter-spacing:.12em}
+body.classroom-mode .video{background:linear-gradient(125deg,#13233d 0%,#203758 70%,#17243b 100%);border-radius:10px;min-height:250px;position:relative;margin:28px 0 32px;padding:40px;border:1px solid #a88d61;box-shadow:0 10px 23px #15253b1c}
+body.classroom-mode .video:before{content:'INSTRUCTOR MEDIA';position:absolute;top:15px;left:18px;color:#d0b178;letter-spacing:.17em;font-size:10px;font-weight:800}
+body.classroom-mode .video .play{font-size:48px;line-height:1.1;margin-bottom:12px}
+body.classroom-mode .video strong{font-size:18px;letter-spacing:.015em}
+body.classroom-mode .video p{color:#d4deea;font-size:13px;line-height:1.6;margin:10px auto 0}
+body.classroom-mode .practice{padding:24px!important;background:#f9fafc;border:1px solid #dde4ec;border-left:5px solid #b78e4b;border-radius:10px;margin:18px 0}
+body.classroom-mode .caseitem{padding:16px 0 16px 22px;border-left:3px solid #c29b58;margin:17px 0 17px 5px}
+body.classroom-mode .caseitem h3{font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.3;color:#162844}
+body.classroom-mode .callout{background:#fbf7ee;border:1px solid #e9dcbf;border-left:4px solid #b58e4e;padding:19px 22px;color:#5b503a;border-radius:7px;line-height:1.7;margin:22px 0}
+body.classroom-mode .actions{border-top:1px solid #e0e7ef;padding-top:22px;margin-top:28px}
+body.classroom-mode .btn{padding:13px 20px;border-radius:6px;min-height:46px}
+body.classroom-mode .btn.gold{background:#c8a262;color:#14233b}
+body.classroom-mode .option{min-height:52px;border-radius:7px;background:#fff;border:1px solid #ccd7e4;margin:10px 0;padding:14px 17px;text-align:left}
+body.classroom-mode .option:hover{border-color:#ac844a;background:#fffdf8}
+body.classroom-mode .table th{background:#132540;color:#f0d5a3}
+body.classroom-mode .table td,body.classroom-mode .table th{padding:13px 15px}
+body.classroom-mode .pill{border-radius:5px;background:#f4ebda;color:#765a30;padding:6px 11px}
+.classroom-masthead{background:#162741;color:#fff;border-radius:12px;padding:26px 34px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:5px solid #c9a66e}
+.classroom-masthead .masthead-kicker{color:#e1c17e;font-size:11px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+.classroom-masthead h2{margin:8px 0!important;color:#fff!important;font-size:25px!important;font-family:Georgia,'Times New Roman',serif}
+.classroom-masthead .masthead-sub{color:#cbd6e5;font-size:12px;line-height:1.6}
+.classroom-masthead button{background:transparent;color:#eed6a3;border:1px solid #9c855b;padding:10px 14px;border-radius:6px;cursor:pointer;white-space:nowrap}
+body.classroom-mode footer{max-width:1260px;margin:auto}
+@media(max-width:900px){body.classroom-mode .layout{grid-template-columns:1fr;padding:0 16px;gap:14px}body.classroom-mode .sidebar{position:static}body.classroom-mode .sidebar .nav{display:inline-flex;width:calc(50% - 2px);vertical-align:top;min-height:56px;border-right:1px solid #e9edf2}body.classroom-mode .sidebar .nav small{display:none}body.classroom-mode .panel{padding:28px 24px}}
+@media(max-width:540px){body.classroom-mode .sidebar .nav{width:100%}body.classroom-mode .panel{padding:24px 18px}body.classroom-mode .video{min-height:210px;padding:26px 14px}.classroom-masthead{padding:22px 18px;display:block}.classroom-masthead button{margin-top:15px}body.classroom-mode .main h2{font-size:23px}}
+
+/* CreditFlex premium full-page visual refresh — original content and behavior retained */
+:root {
+  font-family: "Segoe UI", Inter, Arial, sans-serif;
+  color: #17263c;
+  background: #f3f1ec;
+}
+body {
+  background:
+    radial-gradient(ellipse at 95% 3%, rgba(202,171,108,.13), transparent 38%),
+    linear-gradient(180deg,#f6f4ef,#edf0f4 76%);
+  color: #17263c;
+}
+.top {
+  min-height: 132px;
+  background:
+    radial-gradient(circle at 88% 0%, rgba(221,184,111,.16), transparent 34%),
+    linear-gradient(112deg,#08182d 0%,#172f4e 62%,#102139 100%);
+  border-bottom: 4px solid #cda962;
+  padding: 31px max(24px,calc((100vw - 1280px)/2));
+  box-shadow: 0 14px 35px rgba(15,29,49,.17);
+}
+.brand { gap: 19px; }
+.logo {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  padding: 0;
+  font-family: Georgia,serif;
+  font-size: 28px;
+  color: #12253d;
+  background: linear-gradient(137deg,#f4db9c,#c29a50);
+  border: 1px solid rgba(255,255,255,.35);
+}
+.top strong {
+  font: 700 clamp(24px, 2.5vw, 32px)/1.12 Georgia, "Times New Roman", serif;
+  letter-spacing: -.018em;
+}
+.course-tag {
+  background: rgba(213,170,92,.15);
+  border-color: rgba(243,207,141,.55);
+  color: #f5d89c;
+  padding: 8px 14px;
+  border-radius: 6px;
+  max-width: 100%;
+  white-space: normal;
+}
+.top .badge {
+  border-radius: 5px;
+  color: #f2ddb2;
+  padding: 10px 13px;
+  font-weight: 750;
+  background: rgba(255,255,255,.06);
+}
+.layout {
+  max-width: 1310px;
+  grid-template-columns: 275px minmax(0,1fr);
+  gap: 27px;
+  margin: 36px auto 42px;
+  padding: 0 25px;
+  align-items: start;
+}
+.sidebar {
+  top: 24px;
+  border-radius: 13px;
+  padding: 22px 16px;
+  border: 1px solid #dedfdc;
+  background: #fff;
+  box-shadow: 0 15px 40px rgba(21,38,62,.065);
+}
+.sidebar .eyebrow {
+  color: #a77b35;
+  padding: 2px 9px 14px;
+  font-size: 11px;
+  letter-spacing: .16em;
+}
+.nav {
+  font-size: 14px;
+  border-radius: 7px;
+  border-left: 3px solid transparent;
+  padding: 14px 13px;
+  margin-bottom: 4px;
+  color: #40516b;
+  font-weight: 650;
+}
+.nav:hover:not(.active) { background: #f5f1e9; color: #152d4b; }
+.nav.active {
+  background: #122943;
+  color: #fff;
+  border-left-color: #d1ac65;
+  box-shadow: 0 5px 15px rgba(22,39,67,.15);
+}
+.nav small { margin-top: 3px; font-size: 11px; }
+.panel {
+  border-radius: 14px;
+  border: 1px solid #e2e1dc;
+  padding: 35px 40px;
+  box-shadow: 0 15px 45px rgba(20,35,57,.065);
+  margin-bottom: 23px;
+}
+.main > .panel:first-child {
+  border-top: 4px solid #c9a263;
+}
+.dashboard-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(235px, 38%);
+  background: linear-gradient(126deg,#10253f 0%,#193957 100%);
+  color: #fff;
+  padding: clamp(27px,3vw,43px);
+  border-radius: 13px;
+  gap: 27px;
+  margin-bottom: 25px;
+  position: relative;
+  overflow: hidden;
+}
+.dashboard-hero::after {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border: 1px solid rgba(214,176,103,.18);
+  border-radius: 50%;
+  right: -95px;
+  top: -125px;
+  pointer-events: none;
+}
+.dashboard-hero-copy { position: relative; z-index: 1; }
+.dashboard-hero .eyebrow { color: #e5c58a; font-size: 11px; letter-spacing: .16em; }
+.dashboard-course-tag {
+  color: #1d3045;
+  background: #e4c68b;
+  border: 0;
+  border-radius: 4px;
+  letter-spacing: .10em;
+  padding: 9px 13px;
+  margin: 12px 0;
+}
+.dashboard-hero-copy .h1 {
+  font: 700 clamp(32px, 3.8vw, 51px)/1.10 Georgia,"Times New Roman",serif;
+  letter-spacing: -.035em;
+  color: #fff;
+  margin: 8px 0 17px;
+}
+.dashboard-hero-copy p {
+  color: #dce5ee;
+  line-height: 1.8;
+  font-size: 15px;
+  max-width: 55ch;
+}
+.dashboard-photo-slot {
+  z-index: 1;
+  position: relative;
+  border: 1px dashed rgba(248,222,174,.75);
+  background: linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.045));
+  color: #f0e1c4;
+  border-radius: 9px;
+  min-height: 235px;
+  box-shadow: inset 0 0 0 8px rgba(255,255,255,.025);
+}
+.dashboard-photo-icon { color: #e6c98d; font-size: 43px; }
+.dashboard-photo-slot small { color: #e2d7c4; }
+.grid { gap: 15px; }
+.stat {
+  border-radius: 8px;
+  background: #f7f5f0;
+  border: 1px solid #e9e2d3;
+  padding: 19px;
+  border-top: 3px solid #c6a368;
+}
+.stat b { font-family: Georgia,serif; font-size: 30px; color: #17304c; }
+.stat .muted { font-size: 12px; letter-spacing: .025em; }
+.eyebrow { color: #a0783d; }
+.main .h1, .main h2 {
+  font-family: Georgia,"Times New Roman",serif;
+  letter-spacing: -.018em;
+}
+.main h2 { font-size: 27px; color: #142d49; line-height: 1.2; }
+.main p, .main li { line-height: 1.82; }
+.pathway-heading {
+  display: block;
+  width: 100%;
+  color: #f0cf86 !important;
+  background: linear-gradient(108deg,#0b203a,#183755);
+  border-radius: 8px;
+  border: 1px solid #c6a66b;
+  box-shadow: 0 8px 22px rgba(21,42,67,.14);
+  padding: 19px 24px;
+  font-size: 27px;
+}
+.locked-course-grid { gap: 13px; }
+.locked-course {
+  background: #faf9f6;
+  border: 1px solid #e6e2da;
+  border-radius: 8px;
+  padding: 16px;
+}
+.locked-course strong { color: #253e5c; }
+.btn {
+  background: #152d49;
+  border-radius: 6px;
+  padding: 13px 20px;
+  font-weight: 750;
+  letter-spacing: .012em;
+  min-height: 47px;
+}
+.btn.gold {
+  background: linear-gradient(135deg,#e6c78b,#c8a060);
+  color: #162a43;
+  box-shadow: 0 7px 15px rgba(154,114,49,.15);
+}
+.btn.secondary { border-color: #c9d0d8; background: #fff; }
+.btn:focus-visible, .nav:focus-visible, .option:focus-visible {
+  outline: 3px solid #be944e;
+  outline-offset: 3px;
+}
+.block { border-radius: 9px; }
+.video { border: 1px solid #d2b071; }
+.main .caseitem h3 { color: #162f4b; }
+footer {
+  color: #637184;
+  border-top: 1px solid #dde1e4;
+  max-width: 1300px;
+  margin: auto;
+  padding: 22px;
+}
+body.classroom-mode .top { min-height: 132px; }
+body.classroom-mode .layout { max-width: 1310px; }
+body.classroom-mode .sidebar { border-radius: 13px; }
+body.classroom-mode .panel { border-radius: 14px; }
+body.classroom-mode .classroom-masthead {
+  background: linear-gradient(112deg,#102642,#214261);
+  border: 1px solid #c0a16c;
+  border-bottom: 5px solid #caa665;
+}
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; padding: 0 16px; margin-top: 18px; }
+  .sidebar { position: static; }
+  .panel { padding: 25px 21px; }
+  .top { padding: 23px 18px; min-height: 100px; }
+  .dashboard-hero { grid-template-columns: minmax(0,1fr) minmax(190px,34%); }
+}
+@media (max-width: 620px) {
+  .dashboard-hero { grid-template-columns: 1fr; padding: 25px 20px; }
+  .dashboard-photo-slot { min-height: 210px; }
+  .top .badge { max-width: 100%; }
+  .brand { align-items: flex-start; }
+  .logo { flex-shrink: 0; width: 55px; height: 55px; font-size: 23px; }
+  .top strong { font-size: 23px; }
+  .course-tag { font-size: 10px; padding: 7px 9px; }
+  .main h2 { font-size: 24px; }
+  .pathway-heading { font-size: 23px; padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+}
+
+
+/* Premium editorial syllabus, replacing standard button stacks */
+.syllabus-heading{padding:10px 12px 21px;border-bottom:1px solid #e8e4db;margin-bottom:11px}
+.syllabus-overline{display:block;color:#a47a3c;font-size:10px;font-weight:850;letter-spacing:.19em}
+.syllabus-heading h2{font:700 25px/1.2 Georgia,serif;color:#162d48;margin:8px 0 5px}
+.syllabus-heading p{font-size:12px;color:#788395;margin:0}
+.syllabus-list{display:flex;flex-direction:column;gap:4px}
+.syllabus-link{width:100%;display:grid;grid-template-columns:52px minmax(0,1fr) 13px;align-items:center;gap:11px;min-height:76px;border:0;border-bottom:1px solid #eeece8;border-left:3px solid transparent;background:transparent;text-align:left;color:#24354b;padding:12px 10px 12px 4px;cursor:pointer;transition:background .16s,border-color .16s}
+.syllabus-link:hover{background:#f6f1e8;border-left-color:#c4a166}
+.syllabus-link.active{background:#102943;border-left-color:#deb970;color:#fff;border-radius:4px;box-shadow:0 5px 14px rgba(14,35,62,.14)}
+.syllabus-number{display:grid;place-items:center;min-height:43px;border:1px solid #e3d8c2;border-radius:5px;color:#9a743e;background:#f7f3eb;font:700 11px Georgia,serif;text-align:center;padding:4px}
+.syllabus-link.active .syllabus-number{background:#e7ca91;border-color:#e7ca91;color:#1a304a}
+.syllabus-copy{min-width:0;display:flex;flex-direction:column;gap:4px}
+.syllabus-copy strong{font-size:13px;font-weight:750;line-height:1.3}
+.syllabus-copy small{font-size:11px;line-height:1.35;color:#87909b}
+.syllabus-link.active .syllabus-copy small{color:#d2dbe6}
+.syllabus-chevron{font-size:24px;line-height:1;color:#b7a180}
+.syllabus-link.active .syllabus-chevron{color:#e6c88e}
+.syllabus-link:focus-visible{outline:3px solid #c89d51;outline-offset:2px}
+.syllabus-footnote{margin:18px 9px 4px;border-top:1px solid #e7e2d7;padding-top:15px;color:#717b86;font-size:11px;line-height:1.65}
+/* Classes 2–10: professional syllabus rows rather than fake buttons */
+.locked-course-grid{gap:11px}
+.locked-course{background:linear-gradient(105deg,#fbfaf7,#f7f7f5);border:1px solid #e2ded6;border-left:3px solid #c3ac80;border-radius:5px;min-height:76px;padding:15px 17px}
+.locked-course span:first-child{font-size:16px;opacity:.67}
+.locked-course strong{color:#213954;font:700 16px Georgia,serif}
+.locked-course small{color:#808996;font-size:11px;letter-spacing:.03em}
+@media(max-width:900px){.syllabus-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.syllabus-link{border:1px solid #ece6db;border-left:3px solid transparent;border-radius:5px}}
+@media(max-width:620px){.syllabus-list{grid-template-columns:1fr}.syllabus-link{min-height:68px}}
+
+/* Clearly visible reserved Sunny area; do not substitute an unapproved avatar */
+.instructor-showcase{display:grid;grid-template-columns:minmax(280px,1.05fr) minmax(220px,.95fr);gap:0;border:1px solid #d2bf97;border-radius:12px;overflow:hidden;margin:25px 0;background:#faf8f4}
+.instructor-video-frame{min-height:265px;aspect-ratio:16/9;background:radial-gradient(circle at 50% 35%,#34526e 0%,#132b48 55%,#0c1d33 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;text-align:center;padding:22px;color:#eacb8d;position:relative}
+.instructor-video-frame:after{content:"";position:absolute;inset:12px;border:1px solid rgba(221,191,130,.25);pointer-events:none}
+.instructor-screen-label{font-size:11px;font-weight:800;letter-spacing:.12em;line-height:1.5}
+.instructor-play-icon{font-size:25px;width:72px;height:72px;display:grid;place-items:center;border:2px solid #d8b77e;border-radius:50%;padding-left:4px;color:#f2d49d}
+.instructor-screen-caption{font-size:13px;line-height:1.5;color:#ecdfc6;max-width:280px}
+.instructor-showcase-copy{padding:30px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px}
+.instructor-kicker{font-size:11px;font-weight:800;letter-spacing:.13em;color:#a0783d}
+.instructor-showcase-copy h2{font:700 31px/1.1 Georgia,serif;color:#162c46;margin:0}
+.instructor-showcase-copy p{margin:0;color:#415267;font-size:14px;line-height:1.7}
+.instructor-status{font-size:12px;color:#6f624f;background:#f0e8d8;padding:10px 12px;border-radius:5px}
+.class-duration-banner{display:flex;justify-content:space-between;gap:16px;align-items:center;background:#172e48;color:#fff;border-left:5px solid #d4ad67;border-radius:7px;padding:17px 22px;margin-bottom:18px}
+.class-duration-banner strong{display:block;font-size:16px}.class-duration-banner span:not(.duration-number){font-size:12px;color:#d4dce5}
+.duration-number{font:700 29px Georgia,serif;color:#e9c785;white-space:nowrap}.duration-number small{display:block;text-align:right;font:12px 'Segoe UI',sans-serif;color:#f1e2c7}
+body.classroom-mode .video{min-height:270px;border:1px solid #c7a262;box-shadow:0 10px 28px rgba(17,35,57,.12)}
+@media(max-width:800px){.instructor-showcase{grid-template-columns:1fr}.instructor-video-frame{min-height:225px}.instructor-showcase-copy{padding:24px}}
+@media(max-width:520px){.class-duration-banner{align-items:flex-start;flex-direction:column}.duration-number small{text-align:left}}
+
+/* FIN 101 syllabus cards: presentation only; access and navigation unchanged */
+.pathway-class-one{position:relative;display:block;background:linear-gradient(120deg,#152d49,#244363);border:1px solid #b99a63;border-left:5px solid #ddb873;border-radius:11px;padding:21px 23px;box-shadow:0 8px 22px rgba(18,41,67,.12)}
+.pathway-class-one strong{color:#f2d49b;font-family:Georgia,"Times New Roman",serif;font-size:21px;letter-spacing:.01em}
+.pathway-class-one .pill{display:inline-flex;align-items:center;margin-left:12px;background:#f4e3bd;color:#17324f;border:1px solid #f0d8a4;border-radius:4px;padding:3px 10px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.pathway-class-one .muted{color:#e3eaf1;margin:10px 0 0;font-size:13px}
+.locked-course-grid{gap:14px;margin-top:18px}
+.locked-course{display:flex;gap:15px;align-items:center;min-height:86px;padding:17px 19px;background:#fff;border:1px solid #e0e5eb;border-left:4px solid #c1a06c;border-radius:10px;box-shadow:0 5px 14px rgba(21,41,64,.045);color:#233c57}
+.locked-course span:first-child{display:grid;place-items:center;flex-shrink:0;width:38px;height:38px;border-radius:9px;background:#f2eee5;color:#967441;opacity:1;font-size:17px}
+.locked-course strong{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:19px;color:#1b344f;line-height:1.2}
+.locked-course small{font-family:"Segoe UI",Inter,Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.075em;text-transform:uppercase;color:#7a8796;margin-top:6px}
+@media(max-width:620px){.pathway-class-one{padding:18px}.pathway-class-one strong{font-size:18px}.locked-course{min-height:76px}}
+
+.full-class-one{width:100%;font:inherit;text-align:left;cursor:pointer;background:linear-gradient(120deg,#fffaf0,#ffffff);border-left-color:#bd934d}.full-class-one:hover{border-color:#bd934d;box-shadow:0 8px 22px rgba(21,41,64,.11)}.full-class-one:focus-visible{outline:3px solid #bd934d;outline-offset:3px}.full-class-one span:first-child{font-size:13px;font-weight:800;background:#17324f;color:#eed097}.full-class-one small{color:#755a2e}
+
+/* Targeted refinement: Sunny instructor area only */
+.instructor-showcase-refined{grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);align-items:stretch;border:1px solid #d9d3c9;border-radius:14px;background:#fff;box-shadow:0 14px 32px rgba(18,38,61,.08);margin:28px 0 24px}
+.instructor-showcase-refined .instructor-showcase-copy{padding:clamp(24px,3vw,40px);gap:17px;justify-content:center;background:linear-gradient(150deg,#fff 0%,#fcfaf6 100%)}
+.instructor-heading-line{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.instructor-showcase-refined .instructor-kicker{color:#92703a;letter-spacing:.18em;font-size:10px}
+.instructor-availability{font-size:10px;color:#66758a;border:1px solid #d8dce2;border-radius:20px;padding:5px 10px;background:#f5f6f8}
+.instructor-showcase-refined .instructor-showcase-copy h2{font:700 clamp(29px,3.1vw,41px)/1.12 Georgia,'Times New Roman',serif;color:#132b47;letter-spacing:-.03em}
+.instructor-gold-rule{width:61px;height:3px;background:#c5a05c;border-radius:3px}
+.instructor-showcase-refined .instructor-showcase-copy p{color:#394d64;line-height:1.85;font-size:15px}
+.instructor-lesson-details{display:grid;grid-template-columns:1fr;gap:12px;width:100%;border-top:1px solid #e5e1da;border-bottom:1px solid #e5e1da;padding:15px 0}
+.instructor-lesson-details span{font-size:12px;color:#57677a;line-height:1.55}
+.instructor-lesson-details strong{font-size:11px;color:#a0783d;letter-spacing:.07em;margin-right:10px}
+.instructor-showcase-refined .instructor-footnote{font-size:12px!important;line-height:1.65!important;color:#727d8a!important}
+.instructor-video-refined{aspect-ratio:16/9;min-height:320px;justify-content:space-between;align-items:stretch;background:linear-gradient(140deg,#0a1b30,#15314f 65%,#213e5e);padding:27px 30px;color:#ead09b;gap:10px}
+.instructor-video-refined:after{inset:17px;border:1px solid rgba(222,186,116,.28)}
+.instructor-video-refined .instructor-screen-label{text-align:left;font-size:10px;letter-spacing:.14em;color:#ddc28d}
+.instructor-screen-label span{padding:0 5px;opacity:.55}
+.instructor-media-center{display:flex;flex-direction:column;gap:9px;align-items:center;justify-content:center;flex:1;text-align:center;z-index:1}
+.instructor-media-mark{display:grid;place-items:center;width:74px;height:74px;border:1px solid #d5b679;border-radius:50%;font:700 24px Georgia,serif;background:rgba(208,168,94,.09);color:#f5d69a}
+.instructor-media-center strong{font:700 clamp(21px,2.4vw,28px) Georgia,serif;color:#fff}
+.instructor-media-center>span:last-child{font-size:12px;color:#d9dce0}
+.instructor-video-refined .instructor-screen-caption{max-width:none;text-align:right;font-size:11px;color:#ead2a7}
+@media(max-width:850px){.instructor-showcase-refined{grid-template-columns:1fr}.instructor-video-refined{min-height:270px}.instructor-showcase-refined .instructor-showcase-copy{padding:27px}}
+
+/* Header-only revision */
+.top .brand strong{font-size:clamp(30px,3.3vw,44px);line-height:1.12;letter-spacing:-.025em;display:block}
+@media(max-width:620px){.top .brand strong{font-size:clamp(26px,7vw,35px)}}
+
+/* Targeted syllabus refinements: aligned section controls and prominent FIN 101 */
+.syllabus-heading{padding:21px 18px 20px;background:linear-gradient(122deg,#0c213a,#1b3b5b);border-radius:10px;margin-bottom:14px;border-bottom:3px solid #c9a460;box-shadow:0 8px 19px rgba(17,38,64,.13)}
+.syllabus-heading .syllabus-overline{color:#ddc18c;font-size:10px;letter-spacing:.18em}
+.syllabus-heading h2{font-family:Georgia,serif;font-size:30px;line-height:1.18;color:#f2d18b;margin:9px 0 6px;letter-spacing:-.02em}
+.syllabus-class-label{display:block;font-family:inherit;color:#fff;font-size:21px;font-weight:500;margin-top:4px}
+.syllabus-heading p{color:#d7e0ea;font-size:12px;margin:0;letter-spacing:.025em}
+.syllabus-list{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.syllabus-link{box-sizing:border-box;display:grid;grid-template-columns:44px minmax(0,1fr) 16px;gap:11px;align-items:center;min-height:77px;width:100%;padding:12px 13px;border:1px solid #e6e5df;border-left:3px solid #c4a468;border-radius:8px;background:#fbfaf7;text-align:left}
+.syllabus-link:hover:not(.active){background:#f2eee6;border-color:#c8ae7d}
+.syllabus-link.active{border:1px solid #c4a468;border-left:4px solid #efc77a;border-radius:8px;background:#102943}
+.syllabus-number{height:42px;min-height:42px;width:42px;padding:4px;border-radius:6px}
+.syllabus-copy{min-width:0;text-align:left;align-items:flex-start}
+.syllabus-copy strong,.syllabus-copy small{display:block;text-align:left;overflow-wrap:break-word}
+.syllabus-chevron{justify-self:end;text-align:center}
+@media(max-width:440px){.syllabus-heading h2{font-size:27px}.syllabus-link{grid-template-columns:40px minmax(0,1fr) 13px;padding:10px;gap:8px}.syllabus-number{width:38px;height:39px;min-height:39px}}
+</style></head><body><header class="top"><div class="brand"><div class="logo">CF</div><div><strong>CreditFlex Academy</strong></div></div></header><div class="layout"><aside class="sidebar" id="sidebar"></aside><main class="main" id="main" aria-live="polite"></main></div><footer>Fictional student data • Demo assessments only • No account, payments, grading server, or certificate issuance connected</footer><script>
+const DATA={"modules": [{"title": "What a credit score actually measures", "objective": "Explain what a credit score represents and why a number can change.", "segments": [["The difference between a report and a score", "A credit report is the underlying record: accounts, reported balances, payment history, and inquiries. A credit score is a calculation drawn from particular information in that report. Two scores can differ because they use different scoring models, bureaus, or dates. A score is not a permanent judgment of your character, income, or financial worth."], ["What 300–850 means", "Many standard base FICO Scores range from 300 to 850. Higher scores generally indicate lower predicted credit risk to lenders within that scoring model. Different lenders may use specialized FICO versions or other scoring systems, so the score in a consumer app may not match the one a lender uses."], ["When the number can change", "A lender reports information to a credit bureau, and a scoring system evaluates the information available when a score is requested. A smaller balance does not guarantee an immediate increase: reporting cycles, other accounts, and the specific model all matter. The same person can have different scores at the same moment."], ["What a score does not tell you", "A score alone does not reveal whether a particular loan will be approved or its final rate. Lenders may also examine income, existing debt obligations, employment or other information, depending on the product. Students should avoid promising that a single action will produce a specific point increase."]], "check": [["Which statement best describes a credit score?", ["A permanent grade of your financial worth", "A calculation using information from a credit report", "A complete list of your bank transactions"], 1, "The score summarizes selected report information; the credit report holds the underlying records."], ["A standard base FICO Score usually falls within which range?", ["100–500", "300–850", "500–1,200"], 1, "The commonly cited range for standard base FICO Scores is 300–850."], ["Why might a score in a bank app differ from a lender score?", ["Only one is allowed to be accurate", "They may use different models, bureaus, or dates", "The lender always resets the score"], 1, "Scores can vary by model, bureau, and the snapshot of reported information."], ["When is a score generally calculated?", ["Once per year, on January 1", "When requested, based on available report data", "Immediately every time a card is used"], 1, "Scoring uses credit report information available at the time of calculation."], ["Which is a sound conclusion from a score of 680?", ["Every lender must approve credit", "The score is one factor, not an approval guarantee", "The person has exactly one late payment"], 1, "A score does not establish approval or reveal one exact event."]]}, {"title": "The five FICO scoring categories", "objective": "Identify the general categories and explain which ones deserve the most attention.", "segments": [["Payment history: approximately 35%", "Payment history considers whether credit obligations were paid as agreed. Late payments can matter significantly, but the impact depends on factors such as lateness, recency, frequency, and overall file. Paying on time moving forward is a core habit, although prior accurately reported late payments do not vanish immediately."], ["Amounts owed: approximately 30%", "Amounts owed considers multiple debt indicators, including revolving balance-to-limit ratios. A credit card with a $900 balance and a $3,000 limit is at 30% utilization. The 30% category weight is not a promise that utilization must be exactly 30%, or that being below 30% is always optimal."], ["Length of history: approximately 15%", "Age of the oldest account, average account age, and other measures can matter. A long history can help provide evidence of credit management, but opening a new account solely to improve a score may introduce unnecessary cost or risk."], ["Credit mix and new credit: approximately 10% each", "Credit mix looks at experience across different kinds of accounts. New credit includes recent applications and recently opened accounts. You do not need to borrow unnecessarily to manufacture a better mix. Applications that generate hard inquiries can have a modest impact, and effects differ by scoring model."]], "check": [["Which category generally carries the largest share?", ["Credit mix", "Payment history", "New credit"], 1, "Payment history is commonly described as approximately 35%."], ["How much do amounts owed generally contribute?", ["30%", "5%", "60%"], 0, "Amounts owed is commonly described as approximately 30%."], ["Which category is usually around 15%?", ["New credit", "Credit mix", "Length of credit history"], 2, "Length of credit history is approximately 15%."], ["Which statement about credit mix is safest?", ["Borrow for every loan type to maximize points", "Avoid unnecessary debt simply to change your mix", "It is always more important than payment history"], 1, "Credit mix generally contributes less than on-time payments and prudent balances."], ["Payment history and amounts owed combine for approximately what share?", ["20%", "65%", "85%"], 1, "35% plus 30% equals approximately 65% of the category weighting."]]}, {"title": "Utilization, account age, and inquiries", "objective": "Calculate revolving utilization and distinguish soft from hard inquiries.", "segments": [["How utilization works", "Utilization is revolving balance divided by revolving credit limit, expressed as a percentage. If two cards have limits of $2,000 and $3,000 and balances of $600 and $900, total utilization is $1,500 ÷ $5,000 = 30%. Both individual card and overall usage may matter."], ["What closing a card can change", "Closing a credit card can eliminate an available limit, increasing overall utilization if other balances stay the same. For example, $1,500 owed against $5,000 available is 30%; close an unused card with a $2,000 limit and available credit becomes $3,000, so utilization becomes 50%. Effects depend on your complete profile; a closed account does not automatically disappear from your history."], ["Soft and hard inquiries", "Looking at your own credit report is a soft inquiry and does not reduce a credit score. A lender may initiate a hard inquiry after a credit application; it can affect some scores, usually modestly. Avoid confusing your own review with an application for new credit."], ["From information to action", "Before changing an account, identify its balance, limit, fees, age, and payment status. Ask which action solves a real financial problem. Your priority is sound credit behavior—not chasing a guaranteed number of points."]], "check": [["A $300 balance on a $1,500 limit is what utilization?", ["20%", "50%", "80%"], 0, "300 ÷ 1,500 = 0.20, or 20%."], ["A consumer checks her own credit report. What type of inquiry is it?", ["A hard inquiry", "A soft inquiry", "A collection inquiry"], 1, "A consumer self-check is a soft inquiry and does not affect the score."], ["Closing an unused card can do what?", ["Always raise the score", "Reduce available credit and raise overall utilization", "Increase limits on all remaining cards"], 1, "Removing an available limit may increase utilization when other balances remain."], ["A new credit application may cause which inquiry?", ["Hard inquiry", "Soft inquiry only, always", "No inquiry under any circumstances"], 0, "A lender may run a hard inquiry in connection with an application."], ["What should guide decisions about old credit accounts?", ["A guaranteed point increase", "Full financial context including fees, limits, and balances", "The oldest account must always be closed"], 1, "A responsible decision considers the whole financial situation."]]}], "case": [["Meet Danielle: A Financial Decision, Not a Score-Chasing Exercise", "Danielle is a fictional adult consumer. She has three revolving credit card accounts, currently pays each at least the required minimum by its due date, and has $500 she may be able to put toward balances after essential household expenses. Her goal is to understand which facts she can verify, which decisions involve trade-offs, and why no educator can predict her exact score. These examples do not use live bureau data and do not represent a real person."], ["Read the Credit Card Snapshot Carefully", "Assume the amounts below are balances shown on a hypothetical credit-report snapshot, not necessarily the current account balances in a banking app. Card A reports a $1,400 revolving balance with a $2,000 credit limit; Card B reports $300 with a $3,000 limit; Card C reports $0 with a $1,000 limit. All three are open and current in this snapshot. An installment loan, if Danielle had one, would not be included in this revolving utilization calculation. A reported balance can differ from a later current balance because payments, purchases, and reporting dates do not always coincide."], ["Calculate Individual Versus Overall Utilization", "The general formula is (reported revolving balance ÷ revolving credit limit) × 100. Card A: $1,400 ÷ $2,000 × 100 = 70%. Card B: $300 ÷ $3,000 × 100 = 10%. Card C: $0 ÷ $1,000 × 100 = 0%. Overall: ($1,400 + $300 + $0) ÷ ($2,000 + $3,000 + $1,000) × 100 = $1,700 ÷ $6,000 × 100 = 28.33%, or 28.3% to one decimal place. These percentages describe credit use, not a promised credit-score change. Card A is heavily used even when the overall ratio looks lower."], ["Scenario A: Close the Unused Card", "Suppose Card C closes and its $1,000 available limit is no longer counted in the illustrative revolving-utilization denominator, while the two remaining cards and their balances are unchanged. The example becomes $1,700 ÷ $5,000 × 100 = 34%. This is a 5.7 percentage-point increase from the prior 28.3% (rounded). An account closure does not necessarily erase account history; actual scoring treatment depends on the report, scoring model, and other circumstances. Before closing, Danielle should weigh any annual fee, account terms, and her reasons for keeping or closing the account."], ["Scenario B: Make an Affordable $500 Payment", "Suppose Danielle instead pays $500 toward Card A, keeps all three cards open, does not add new charges, and the lower balance appears in a later credit-report snapshot. Card A becomes $900 ÷ $2,000 × 100 = 45%. Overall revolving balances become $1,200; therefore overall utilization is $1,200 ÷ $6,000 × 100 = 20%. Her payment only helps the utilization shown in a score based on that later reported snapshot, not necessarily immediately when she makes the payment. She must still consider interest, minimum payment requirements, her budget, and emergency cash needs."], ["Understand FICO Factors Without Predicting Points", "For general educational purposes, the five commonly quoted FICO categories are payment history about 35%, amounts owed about 30% (including revolving utilization, but not limited to it), length of credit history about 15%, new credit about 10%, and credit mix about 10%. These describe broad importance in standard FICO models, not an exact personal formula or a points-per-action chart. Danielle cannot calculate her next FICO score from these weights. Checking her own report is a soft inquiry that does not affect the score; an explicitly soft-pull prequalification generally does not affect it either. A formal credit application commonly involves a hard inquiry that can have a usually modest, temporary scoring impact. Prequalification practices vary, so she should check whether the lender says the inquiry is soft or hard before proceeding."], ["A Responsible Action Plan", "Danielle should first protect every required on-time payment, verify the reported account balances and limits, avoid unnecessary new applications, and compare affordable payment choices against immediate living expenses. If a card offers a purchase grace period and she meets its terms, paying the full statement balance by the due date generally avoids interest on eligible new purchases; this is not the same as guaranteeing a lower reported utilization percentage, since reporting snapshots can occur at other times. No one can legitimately promise a specific point increase, a guaranteed approval, or a fixed scoring timeline from these decisions."]], "practice": [{"kind": "number", "title": "Calculate Individual Revolving Utilization — Card A", "text": "Use the fictional credit-report snapshot. Card A is a revolving credit card with a reported balance of $1,400 and a credit limit of $2,000. Calculate Card A utilization as a percentage. Enter the number only, without the % sign.", "answer": 70, "explain": "Correct calculation: ($1,400 ÷ $2,000) × 100 = 70%. Use this one card’s balance and limit, not the combined balances and limits. A 70% ratio is not a score or a promise of future points."}, {"kind": "number", "title": "Calculate Overall Revolving Utilization", "text": "Three fictional revolving cards report balances of $1,400, $300, and $0. Their respective limits are $2,000, $3,000, and $1,000. Calculate overall utilization, rounded to ONE decimal place. Enter the number only. Do not include any installment loans.", "answer": 28.3, "explain": "Total reported revolving balance = $1,700; total revolving limit = $6,000. ($1,700 ÷ $6,000) × 100 = 28.333...%, which rounds to 28.3%. Do not average the three individual percentages: accounts have unequal credit limits."}, {"kind": "number", "title": "Analyze Closing an Unused Card", "text": "Fictional scenario: Card C, with a $1,000 limit and $0 reported balance, closes and is excluded from available revolving limits. Cards A and B remain open with unchanged combined reported balances of $1,700 and combined limits of $5,000. Calculate the NEW overall utilization percentage.", "answer": 34, "explain": "($1,700 ÷ $5,000) × 100 = 34%. The numerator remains $1,700, but the denominator decreases. This illustrates a possible utilization consequence; it does not guarantee a credit-score drop or mean closing a card is always wrong."}, {"kind": "number", "title": "Analyze an Affordable Payment and Later Report", "text": "Fictional scenario: Danielle pays $500 toward Card A. Assume no new purchases or fees, all three revolving accounts stay open, and the payment is reflected in a later credit-report snapshot. Total reported revolving balances become $1,200; total limits stay $6,000. Calculate NEW overall utilization as a percentage.", "answer": 20, "explain": "($1,200 ÷ $6,000) × 100 = 20%. This is a later reported utilization scenario, not an instant or guaranteed score increase. Paying a full statement balance by its due date and reducing the balance shown on a bureau snapshot are related but distinct concepts."}, {"kind": "choice", "title": "Select a Responsible Credit Decision", "text": "Fictional scenario: Danielle has limited cash after essential living expenses. Which approach is most responsible when deciding how to manage her revolving credit?", "options": ["Borrow money she does not need solely to improve credit mix", "Protect required on-time payments and plan affordable balance reductions", "Promise herself a 40-point increase by next month"], "answer": 1, "explain": "The second answer is best because it protects payment obligations and respects her budget. Taking unnecessary new debt can add costs and risk; credit mix does not justify borrowing simply to chase a score. A 40-point promise is unsupported: score results and reporting dates vary."}, {"kind": "choice", "title": "Distinguish Soft and Hard Credit Inquiries", "text": "Danielle reviews her own credit report. She later considers an explicitly soft-pull prequalification and a formal application for a new credit card. Which statement is most accurate?", "options": ["All three actions always produce hard inquiries and lower the score", "Her own review and a confirmed soft-pull prequalification do not affect the score; a formal application commonly creates a hard inquiry", "Checking her own credit report erases previously reported accounts"], "answer": 1, "explain": "The second answer is correct. Reviewing your own report is a soft inquiry, and a prequalification expressly using a soft pull does not affect the score. A formal application generally involves a hard inquiry, which may have a modest, temporary impact. The first choice wrongly treats every check as hard; the third wrongly claims a self-check deletes account history. Confirm the lender’s inquiry type because not every process labeled prequalification works identically."}], "final": [["What does a credit score summarize?", ["Information calculated from a credit report", "A person’s entire character", "Only annual salary"], 0, "A score is a calculation using information in a credit file."], ["What is a common base FICO Score range?", ["200–600", "300–850", "400–1,400"], 1, "Many base FICO Scores span 300 to 850."], ["Which typically has the highest FICO weight?", ["Payment history", "Credit mix", "New credit"], 0, "Payment history is generally weighted at approximately 35%."], ["Which typically represents about 30%?", ["Length of history", "Amounts owed", "New credit"], 1, "Amounts owed is commonly about 30%."], ["What share is generally associated with credit history length?", ["15%", "35%", "50%"], 0, "Length of credit history is generally about 15%."], ["Credit mix generally represents about what share?", ["40%", "10%", "25%"], 1, "Credit mix is commonly described as about 10%."], ["New credit generally represents about what share?", ["10%", "45%", "5%"], 0, "New credit is commonly described as about 10%."], ["Which action is a soft inquiry?", ["A consumer checking her own report", "Applying for a new personal loan", "A lender making a new-credit inquiry"], 0, "Checking your own credit report does not affect your credit score."], ["Danielle owes $1,700 on $6,000 total revolving limits. Approximate utilization?", ["28.3%", "60%", "6%"], 0, "1,700 ÷ 6,000 × 100 is about 28.3%."], ["What can happen if an unused credit card is closed?", ["The remaining cards get higher limits automatically", "Overall utilization may rise", "It always raises the score"], 1, "Losing a credit limit can raise utilization if other balances remain."]]};
+const EXTENDED_LECTURES=[[["Look Behind the Number", "Imagine Danielle sees a score of 642 on Monday and 655 a month later. She might assume the 13-point change means she is suddenly a different lending risk. But before drawing that conclusion, she should ask which scoring model was used, which bureau supplied the data, and when the balances were reported. A credit score is a snapshot calculated from available credit information—not a permanent grade or a promise of approval. A lender also may consider income, debt obligations, and its own underwriting requirements."], ["Walk Through a Real Report", "Start with the identification section, then review each account for the creditor, open date, credit limit or loan amount, reported balance, payment status, and date updated. Next, look at collections, public records if present, and inquiries. A report contains underlying facts; it does not necessarily show the exact score a future lender will use. If Danielle finds a card listed twice, she should first check whether the entries represent different account owners, a transferred account, or an actual duplicate before disputing it."], ["Practice the Difference", "Picture two people with the same reported credit balance. One has a much larger total credit limit and a longer history of timely payments. Their scores need not be identical. Now suppose one person checks a free credit score application on Tuesday while a lender checks another scoring model on Friday. Different numbers are possible without either number being fraudulent. Explain in your own words why the report is the source material and the score is the calculated result."], ["Pause and Reflect", "What would you verify first if your credit score suddenly changed? Choose a practical sequence: check the date and model, obtain your own report, review reported balances and recent activity, and investigate any information you do not recognize. Avoid paying someone who guarantees a precise increase in points; no educator can make such a guarantee."]], [["Why Payment History Matters", "Payment history is commonly the most influential category in many FICO scoring models, but the category percentages are broad guides, not a formula for calculating individual score changes. A single late payment might have a different impact depending on the rest of the file and the scoring model. Danielle should distinguish the payment due date from the date information is reported to a bureau, and she should confirm that an account marked late was actually late before challenging the record."], ["Amounts Owed Are Not the Same as Debt Quality", "Suppose one consumer owes $800 on a credit card with a $1,000 limit, while another owes $800 on a card with a $5,000 limit. Their individual revolving utilization rates are 80% and 16%. That difference can matter even though the dollar amount is the same. Installment loans are treated differently from revolving credit, and someone should not borrow unnecessary money solely to create more account types."], ["Age, Mix, and New Credit", "Credit history length can reflect the ages of the oldest and newest accounts and their average age; opening new accounts changes that picture over time. Credit mix looks at experience with different account types, not a shopping list you must complete. New credit reflects such factors as recently opened accounts and certain inquiries. A self-check of your own report is different from a lender-triggered hard inquiry connected to an application."], ["Apply the Five Categories to a Decision", "Danielle receives an offer for a new card with a large limit and a yearly fee. She should not apply only because it might lower her utilization percentage. First she can compare the fee, terms, likelihood of using the card responsibly, and whether a hard inquiry or new-account age would offset a benefit. Sensible credit management starts with reliable payments and affordable balances rather than attempting to manipulate a category percentage."]], [["Calculate Before You Decide", "Danielle has a $2,000-limit card with a $1,400 reported balance, a $3,000-limit card with a $300 balance, and an unused $1,000-limit card. Her overall utilization is $1,700 divided by $6,000, or about 28.3%. But the first card is at 70%, which matters because an individual card can have a high ratio even if the overall number appears moderate. Write down both the individual-card calculation and the combined calculation before making a recommendation."], ["What Actually Changes When a Card Closes", "If she closes her unused $1,000-limit card and the issuer no longer counts that limit as available, her combined credit limit becomes $5,000. With the same $1,700 balance, overall utilization becomes 34%. That does not mean a specific score loss is guaranteed: the effect depends on how the account is reported and the full credit profile. A closed account may remain on a report for years; closing it does not erase its history immediately."], ["Reporting Dates Versus Due Dates", "A consumer might pay on time before the due date and still see a balance on the credit report. Creditors often report a balance based on a particular point in the billing cycle. Danielle can look at her statement closing date, due date, and last reported balance to understand the snapshot. She should still prioritize avoiding interest and making required payments, not relying on a reporting-date trick to solve a cash-flow problem."], ["Build an Action Plan Without Promises", "Danielle needs a realistic plan she can maintain. First, check all payment due dates and arrange reminders or affordable automatic payments. Second, review the balances and interest rates, then choose a manageable repayment amount. Third, avoid unnecessary applications and check the terms of any account she is thinking of closing. Fourth, inspect reports periodically for errors. Her goal is to improve financial stability; an exact score change cannot be predicted."]]];
+const state={page:'dashboard',module:0,checkAnswers:{},checkSubmitted:{},practiceAnswers:{},practiceChecked:{},quizAnswers:{},quizSubmitted:false};
+const esc=(s)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const qbtn=(options,selected,onclick)=>options.map((o,i)=>`<button class="option ${selected===i?'selected':''}" onclick="${onclick}(${i})" type="button">${String.fromCharCode(65+i)}. ${esc(o)}</button>`).join('');
+const go=(page)=>{state.page=page;render();window.scrollTo({top:0,behavior:'smooth'})};
+const moduleDone=(m)=>DATA.modules[m].check.every((_,i)=>state.checkSubmitted[`${m}-${i}`]);
+const practiceDone=()=>DATA.practice.every((_,i)=>state.practiceChecked[i]);
+const allChecks=()=>DATA.modules.every((_,i)=>moduleDone(i));
+const quizDone=()=>state.quizSubmitted;
+function sidebar(){
+ const items=[
+  ['dashboard','Overview','Course Dashboard','Your class at a glance'],
+  ['lecture','01','Instructor Lessons','Learn the foundations'],
+  ['case','02','Realistic Case Study','Follow Danielle’s decisions'],
+  ['practice','03','Independent Practice','Six applied exercises'],
+  ['checks','04','Knowledge Checks','Test your understanding'],
+  ['quiz','05','Class 1 Assessment','Final assessment preview']
+ ];
+ return `<div class="syllabus-heading"><span class="syllabus-overline">CREDITFLEX ACADEMY</span><h2>FIN 101 <span class="syllabus-class-label">Class 1</span></h2><p>Course Sections</p></div><nav class="syllabus-list" aria-label="Class 1 lesson sections">${items.map(([page,num,title,desc])=>`<button type="button" class="syllabus-link ${state.page===page?'active':''}" ${state.page===page?'aria-current="page"':''} onclick="go('${page}')"><span class="syllabus-number">${esc(num)}</span><span class="syllabus-copy"><strong>${esc(title)}</strong><small>${esc(desc)}</small></span><span class="syllabus-chevron" aria-hidden="true">›</span></button>`).join('')}</nav><div class="syllabus-footnote">Private course preview. Sections remain open for proofreading; paid access will require a separate verified enrollment system.</div>`;
+}
+function dashboard(){return `<section class="panel"><div class="dashboard-hero"><div class="dashboard-hero-copy"><div class="eyebrow">Welcome to the private Academy classroom</div><div class="dashboard-course-tag">FIN 101 • Class 1</div><h1 class="h1">Understanding Your Credit Score</h1><p>A guided 40-minute learning plan built around instruction, a credit case study, independent practice, and knowledge checks.</p></div><div class="dashboard-photo-slot" role="img" aria-label="Reserved space for a future dashboard photograph"><span class="dashboard-photo-icon" aria-hidden="true">▧</span><strong>Dashboard Photo</strong><small>Reserved for your approved picture</small></div></div><section class="instructor-showcase instructor-showcase-refined" aria-label="Sunny instructor presentation and reserved video area"><div class="instructor-showcase-copy"><div class="instructor-heading-line"><span class="instructor-kicker">YOUR COURSE INSTRUCTOR</span><span class="instructor-availability">Instructor video pending</span></div><h2>Guided by Sunny</h2><div class="instructor-gold-rule" aria-hidden="true"></div><p>Learn how credit works through clear explanations, real-world situations, and practical exercises you can review at your own pace.</p><div class="instructor-lesson-details"><span><strong>FIN 101</strong> Financial literacy</span><span><strong>CLASS 01</strong> Understanding Your Credit Score</span></div><p class="instructor-footnote">Your approved Sunny video and voice will be added here when the recording is ready.</p></div><div class="instructor-video-frame instructor-video-refined" aria-label="Reserved space for approved Sunny instructor video; playback is not available"><span class="instructor-screen-label">CREDITFLEX ACADEMY <span aria-hidden="true">/</span> INSTRUCTOR VIDEO</span><div class="instructor-media-center"><span class="instructor-media-mark" aria-hidden="true">CF</span><strong>Sunny’s Lesson Studio</strong><span>Approved video placement · 16:9</span></div><span class="instructor-screen-caption">Video and voice are not yet connected</span></div></section><div class="class-duration-banner"><div><strong>Class 1 learning plan</strong><span>Instruction, case study, practice and knowledge check</span></div><span class="duration-number">40 <small>minutes planned</small></span></div><div class="grid"><div class="stat"><b>10 min</b><span class="muted">Teaching</span></div><div class="stat"><b>10 min</b><span class="muted">Case analysis</span></div><div class="stat"><b>15 min</b><span class="muted">Independent practice</span></div></div><p class="note">Plus 5 minutes of knowledge-check review. Timings are lesson targets, not automatically verified instructional hours.</p><div class="actions"><button class="btn gold" onclick="go('welcome')">Enter Class 1 →</button><button class="btn secondary" onclick="go('proofread')">Proofread Entire Class 1</button></div></section><section class="panel"><h2>What You Will Be Able to Do</h2><ul><li>Explain the difference between a credit report and a credit score.</li><li>Identify the five general FICO scoring categories and their approximate weights.</li><li>Calculate credit card utilization using realistic statements.</li><li>Describe how account closure and credit inquiries can affect decisions.</li><li>Make a responsible action plan without promising a score increase.</li></ul></section><section class="panel"><h2 class="pathway-heading">FIN 101 Course Pathway</h2><div class="block pathway-class-one"><strong>Class 1 • Credit scores</strong> <span class="pill">Preview</span><p class="muted">Sample classroom available for review.</p></div>${`<div class="locked-course-grid" aria-label="Full Classes 1 through 10, paid course catalog"><div class="locked-course"><span aria-hidden="true">🔒</span><span><strong>Class 1 • Understanding Your Credit Score</strong><small>Full Class · Paid Course · Locked</small></span></div>${Array.from({length:9},(_,i)=>`<div class="locked-course"><span aria-hidden="true">🔒</span><span><strong>Class ${i+2}</strong><small>Paid Course · Locked</small></span></div>`).join('')}</div>`}<p class="note">The public Academy will offer exactly one separate Sunny-led sample lesson; the complete ten classes belong to paying members. This offline file does not implement access control.</p></section>`}
+function welcome(){return `<section class="panel"><div class="eyebrow">Class 1 • Instructor introduction</div><h1 class="h1">Welcome to Your Credit Score Classroom</h1><div class="video"><div class="play">▷</div><strong>Sunny — Approved Instructor Video Area</strong><p>Approved Sunny face and voice are intentionally not replaced or generated. This area will use the original approved media asset when connected.</p></div><h2>Suggested opening script (new teaching draft)</h2><p>“Welcome to CreditFlex Academy. I'm Sunny, and today we're going to look beyond the number you see in a credit app. By the end of this class, you'll be able to recognize the information behind a score, read a realistic credit example, and make an informed decision about credit card balances and inquiries. You can go back and review the material whenever you need to.”</p><div class="callout">Student controls planned for the approved Sunny recording: Play, Pause, Rewind, Replay, and Next Section. No browser-generated voice is presented as Sunny in this preview.</div><div class="actions"><button class="btn" onclick="go('lecture')">Start teaching sections →</button></div></section>`}
+function lecture(){let m=state.module,item=DATA.modules[m];return `<section class="panel"><div class="eyebrow">Part 1 • Instructor teaching • Module ${m+1} of 3</div><h1 class="h1">${esc(item.title)}</h1><div class="muted">Learning objective: ${esc(item.objective)}</div><div class="video"><div class="play">▷</div><strong>Sunny lesson recording • Awaiting approved audio</strong><p>Text teaching is available below. The actual instructor video/audio is not connected.</p></div>${item.segments.concat(EXTENDED_LECTURES[m]).map(([h,t],i)=>`<article class="block"><div class="eyebrow">Teaching Section ${i+1} of 8</div><h3>${esc(h)}</h3><p>${esc(t)}</p></article>`).join('')}<div class="callout"><strong>Instructor reflection:</strong> Which information in a credit file can a consumer verify, and which outcomes can no educator honestly guarantee?</div><div class="actions"><button class="btn secondary" ${m===0?'disabled':''} onclick="state.module=Math.max(0,state.module-1);render()">← Previous module</button>${m<2?`<button class="btn" onclick="state.module++;render();window.scrollTo(0,0)">Next module →</button>`:`<button class="btn" onclick="go('case')">Analyze real-world case →</button>`}<button class="btn secondary" onclick="state.module=${m};go('checks')">5-question module check</button></div></section>`}
+function caseview(){return `<section class="panel"><div class="eyebrow">Part 2 • Approximately 10 minutes</div><h1 class="h1">Case study: Danielle's Credit Choices</h1><p class="muted">A fictional consumer case. Read each stage, predict what might happen, and compare the arithmetic before viewing the worked conclusion.</p><div class="callout"><strong>Course reference:</strong> Standard FICO scoring categories are general guidelines rather than personal score formulas. See <a href="https://www.myfico.com/credit-education/whats-in-your-credit-score" target="_blank" rel="noopener noreferrer">myFICO scoring factors</a> and the <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-inquiry-en-1317/" target="_blank" rel="noopener noreferrer">CFPB explanation of credit inquiries</a>. All data below is fictional and for education only.</div><div style="overflow-x:auto"><table class="table"><thead><tr><th>Account</th><th>Limit</th><th>Reported balance</th><th>Status</th></tr></thead><tbody><tr><td>Card A</td><td>$2,000</td><td>$1,400</td><td>Current</td></tr><tr><td>Card B</td><td>$3,000</td><td>$300</td><td>Current</td></tr><tr><td>Card C</td><td>$1,000</td><td>$0</td><td>Current</td></tr><tr><th>Total</th><th>$6,000</th><th>$1,700</th><th>—</th></tr></tbody></table></div>${DATA.case.map(([h,t],i)=>`<article class="caseitem"><h3>${i+1}. ${esc(h)}</h3><p>${esc(t)}</p></article>`).join('')}<div class="callout"><strong>Critical thinking:</strong> A high balance on one card can matter even when overall utilization looks moderate. Consider cash-flow needs, account fees, and payment dates—not just a score.</div><div class="actions"><button class="btn" onclick="go('practice')">Try the hands-on activities →</button><button class="btn secondary" onclick="go('lecture')">Review lecture</button></div></section>`}
+function practice(){return `<section class="panel"><div class="eyebrow">Part 3 • Approximately 15 minutes</div><h1 class="h1">Independent practice lab</h1><p>Work through the fictional card statements and explain the effect of a financial decision. You can revise answers and recheck them as often as needed.</p><p class="pill">${DATA.practice.filter((_,i)=>state.practiceChecked[i]).length} of 6 activities checked</p>${DATA.practice.map((p,i)=>`<section class="block practice"><div class="eyebrow">Activity ${i+1}</div><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p>${p.kind==='number'?`<label for="answer-${i}">Your answer (%): </label><input class="num" id="answer-${i}" type="number" step="0.1" value="${esc(state.practiceAnswers[i]??'')}" oninput="setPractice(${i},this.value)" />`:qbtn(p.options,state.practiceAnswers[i],`pickPractice.bind(null,${i})`)}<button class="btn secondary" style="margin-top:8px" onclick="checkPractice(${i})">Check answer</button>${state.practiceChecked[i]?`<div class="result ${isPracticeCorrect(i)?'':'wrong'}"><strong>${isPracticeCorrect(i)?'Correct':'Review and try again'}</strong><br>${esc(p.explain)}</div>`:''}</section>`).join('')}<div class="actions"><button class="btn" onclick="go('checks')">Continue to knowledge checks →</button><button class="btn secondary" onclick="go('case')">Back to case study</button></div></section>`}
+function checks(){return `<section class="panel"><div class="eyebrow">Part 4 • Approximately 5 minutes of review</div><h1 class="h1">Module knowledge checks</h1><p>Five multiple-choice questions follow each lecture module. In the finished course, these checks support learning before a student advances. Here you can review all three checks and see explanations immediately.</p><div class="actions">${DATA.modules.map((m,i)=>`<button class="btn ${state.module===i?'':'secondary'}" onclick="state.module=${i};render()">Module ${i+1}${moduleDone(i)?' ✓':''}</button>`).join('')}</div><h2>${esc(DATA.modules[state.module].title)}</h2>${DATA.modules[state.module].check.map((q,i)=>{let k=`${state.module}-${i}`,selected=state.checkAnswers[k],submitted=state.checkSubmitted[k];return `<section class="block"><strong>${i+1}. ${esc(q[0])}</strong>${qbtn(q[1],selected,`pickCheck.bind(null,${state.module},${i})`)}<button class="btn secondary" onclick="checkModule(${state.module},${i})" ${selected===undefined?'disabled':''}>Check answer</button>${submitted?`<div class="result ${selected===q[2]?'':'wrong'}"><strong>${selected===q[2]?'Correct':'Review this answer'}</strong><br>${esc(q[3])}</div>`:''}</section>`}).join('')}<div class="callout">Module ${state.module+1}: ${DATA.modules[state.module].check.filter((_,i)=>state.checkSubmitted[`${state.module}-${i}`]).length} of 5 questions checked.</div><div class="actions"><button class="btn secondary" onclick="go('practice')">← Back to practice</button>${state.module<2?`<button class="btn" onclick="state.module++;render();window.scrollTo(0,0)">Next module check →</button>`:`<button class="btn" onclick="go('quiz')">Go to Class 1 assessment →</button>`}</div></section>`}
+function quiz(){let correct=DATA.final.filter((q,i)=>state.quizAnswers[i]===q[2]).length, answered=DATA.final.filter((q,i)=>state.quizAnswers[i]!==undefined).length;return `<section class="panel"><div class="eyebrow">Class 1 • Offline assessment demo</div><h1 class="h1">Credit Score Foundations — 10 Questions</h1><p>Answer every question. This demo calculates results in your browser and displays explanations. <strong>These are not official grades.</strong> The production assessment requires authenticated server-side grading.</p><div class="progress"><div style="width:${answered*10}%"></div></div><p class="note">${answered} of 10 answered • 80% benchmark (8 out of 10) for this class demo</p>${DATA.final.map((q,i)=>`<section class="block"><strong>${i+1}. ${esc(q[0])}</strong>${qbtn(q[1],state.quizAnswers[i],`pickQuiz.bind(null,${i})`)}${state.quizSubmitted?`<div class="result ${state.quizAnswers[i]===q[2]?'':'wrong'}"><strong>${state.quizAnswers[i]===q[2]?'Correct':'Needs review'}</strong><br>${esc(q[3])}</div>`:''}</section>`).join('')}${state.quizSubmitted?`<div class="result ${correct<8?'wrong':''}"><h2 style="margin:0">Demo result: ${correct}/10 (${correct*10}%)</h2><p>${correct>=8?'You reached the Class 1 practice benchmark.':'Continue studying and retry the questions.'} No grade was saved and no certificate was issued.</p></div>`:''}<div class="actions"><button class="btn" ${answered<10?'disabled':''} onclick="state.quizSubmitted=true;render();window.scrollTo(0,0)">Check all 10 answers</button><button class="btn secondary" onclick="state.quizSubmitted=false;state.quizAnswers={};render()">Retake demo</button><button class="btn secondary" onclick="go('dashboard')">Back to Dashboard</button></div></section>`}
+function proofread(){return `<section class="panel"><div class="eyebrow">Private owner-only proofreading view</div><h1 class="h1">Review All of Class 1</h1><p>Everything below is shown in reading order. This view is for proofreading only; it does not grade students or unlock paid lessons.</p><div class="actions"><button class="btn secondary" onclick="go('dashboard')">← Back to Dashboard</button><button class="btn gold" onclick="go('lecture')">Open Interactive Lessons →</button></div></section>`+
+`<section class="panel"><h2>Sunny — Welcome Script</h2><p>Welcome to CreditFlex Academy. I'm Sunny, and today we're going to look beyond the number you see in a credit app. By the end of this class, you'll be able to recognize the information behind a score, read a realistic credit example, and make an informed decision about credit card balances and inquiries. You can go back and review the material whenever you need to.</p><p class="note">Approved Sunny voice/video is not connected in this private file.</p></section>`+
+DATA.modules.map((m,i)=>`<section class="panel"><div class="eyebrow">Module ${i+1} of 3</div><h2>${esc(m.title)}</h2><p><strong>Objective:</strong> ${esc(m.objective)}</p>${m.segments.concat(EXTENDED_LECTURES[i]).map(([h,t],j)=>`<article class="block"><div class="eyebrow">Section ${j+1}</div><h3>${esc(h)}</h3><p>${esc(t)}</p></article>`).join('')}<h3>Module ${i+1} • Five-Question Knowledge Check</h3>${m.check.map((q,k)=>`<article class="block"><strong>${k+1}. ${esc(q[0])}</strong><ol type="A">${q[1].map(o=>`<li>${esc(o)}</li>`).join('')}</ol><p class="muted"><strong>Proofreading key:</strong> ${esc(q[1][q[2]])}. ${esc(q[3])}</p></article>`).join('')}</section>`).join('')+
+`<section class="panel"><h2>Danielle's Case Study</h2>${DATA.case.map(([h,t],i)=>`<article class="block"><h3>${i+1}. ${esc(h)}</h3><p>${esc(t)}</p></article>`).join('')}</section>`+
+`<section class="panel"><h2>Independent Practice — Six Activities</h2>${DATA.practice.map((p,i)=>`<article class="block"><h3>${i+1}. ${esc(p.title)}</h3><p>${esc(p.text)}</p><p class="muted"><strong>Proofreading answer/explanation:</strong> ${esc(p.explain)}</p></article>`).join('')}</section>`+
+`<section class="panel"><h2>Class 1 Final Assessment — ${DATA.final.length} Questions</h2><p class="note">Answers are displayed here for owner proofreading. This is not a secure student assessment.</p>${DATA.final.map((q,i)=>`<article class="block"><h3>Question ${i+1}</h3><p>${esc(q[0])}</p><ol type="A">${q[1].map(o=>`<li>${esc(o)}</li>`).join('')}</ol><p class="muted"><strong>Answer:</strong> ${esc(q[1][q[2]])}. ${esc(q[3]||'')}</p></article>`).join('')}<button class="btn" onclick="go('dashboard')">Return to Dashboard</button></section>`}
+function render(){
+  const isClassroom=state.page!=='dashboard';
+  document.body.classList.toggle('classroom-mode',isClassroom);
+  document.getElementById('sidebar').innerHTML=sidebar();
+  const content=({dashboard,welcome,lecture,case:caseview,practice,checks,quiz,proofread}[state.page]||dashboard)();
+  if(!isClassroom){document.getElementById('main').innerHTML=content;return;}
+  const labels={welcome:'Meet Your Instructor',lecture:'Instructor-Led Learning',case:'Applied Case Study',practice:'Independent Practice',checks:'Knowledge Checks',quiz:'Class Assessment',proofread:'Faculty Proofreading View'};
+  const title=labels[state.page]||'FIN 101 Classroom';
+  document.getElementById('main').innerHTML=`<div class="classroom-masthead"><div><div class="masthead-kicker">FIN 101 / Class 01 / Credit Education</div><h2>${title}</h2><div class="masthead-sub">CreditFlex Academy · Private teaching preview · Curriculum under review</div></div><button type="button" onclick="go('dashboard')">← Course Dashboard</button></div>${content}`;
+}
+function setPractice(i,v){state.practiceAnswers[i]=v;state.practiceChecked[i]=false}
+function pickPractice(i,j){state.practiceAnswers[i]=j;state.practiceChecked[i]=false;render()}
+function isPracticeCorrect(i){const p=DATA.practice[i];return p.kind==='number'&&state.practiceAnswers[i]!==''&&state.practiceAnswers[i]!==undefined?Math.abs(Number(state.practiceAnswers[i])-p.answer)<0.06:state.practiceAnswers[i]===p.answer}
+function checkPractice(i){if(state.practiceAnswers[i]===undefined||state.practiceAnswers[i]===''){return}state.practiceChecked[i]=true;render()}
+function pickCheck(m,i,v){let k=`${m}-${i}`;state.checkAnswers[k]=v;state.checkSubmitted[k]=false;render()}
+function checkModule(m,i){state.checkSubmitted[`${m}-${i}`]=true;render()}
+function pickQuiz(i,v){state.quizAnswers[i]=v;state.quizSubmitted=false;render()}
+render();
 </script></body></html>
